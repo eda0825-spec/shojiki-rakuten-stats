@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T10:00:03Z",
+  "updatedAt": "2026-11-28T18:09:53Z",
   "product": "sh-j002",
   "itemNumber": "10000004",
   "summary": {
     "rating": 4.59,
-    "count": 988
+    "count": 992
   },
-  "reviewsCount": 1008,
-  "activeCount": 955,
+  "reviewsCount": 1009,
+  "activeCount": 956,
   "removedCount": 53,
-  "newReviewsThisRun": 3,
+  "newReviewsThisRun": 1,
   "removedThisRun": 0,
   "reappearedThisRun": 0,
   "fullRescan": false,
@@ -45,6 +45,18 @@
       "title": "お買い得",
       "body": "届いた時こんなおもちゃみたいな小さくて軽い物で凄く不安になりました。\n組み立てて実際に使ってみると、吸引力もあるし、細かい所まで綺麗にゴミが取れて使い勝手が凄く良かったです。\nノズルがペタッと折れてペットの下にちゃんと密着して掃除機がかけられるのも嬉しいですね\nダストカップの装着が慣れるまで戸惑いますが、分かりやすく図式の取付方法を取説とは別に一枚で見やすいように入れてくれていたので、少しコツは要りますが、許容範囲です。",
       "nickname": "購入者",
+      "age": null,
+      "gender": null,
+      "first_seen_at": "2026-11-28",
+      "last_seen_at": "2026-11-28"
+    },
+    {
+      "id": "4dab307957b4497a",
+      "rating": 5,
+      "postDate": "2026-11-28",
+      "title": null,
+      "body": "一人暮らしの部屋には十分すぎる吸いの良さと軽さでした。クイックルワイパーとハンディクリーナーで凌いできましたが、カーペットを購入したので、ここまで目に見えてゴミが取れると楽しいです。また、家族経営の小さな会社とのことでしたが、お手紙も入っており、今のところ不備は全くありませんが、きちんと対応してくださりそうな丁寧な梱包でした。",
+      "nickname": "なな___08",
       "age": null,
       "gender": null,
       "first_seen_at": "2026-11-28",
