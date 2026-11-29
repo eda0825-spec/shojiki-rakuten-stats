@@ -1,19 +1,31 @@
 {
-  "updatedAt": "2026-11-29T08:28:38Z",
+  "updatedAt": "2026-11-29T17:32:01Z",
   "product": "sh-j001",
   "itemNumber": "10000000",
   "summary": {
-    "rating": 4.55,
-    "count": 2110
+    "rating": 4.56,
+    "count": 2116
   },
-  "reviewsCount": 2022,
-  "activeCount": 1982,
+  "reviewsCount": 2023,
+  "activeCount": 1983,
   "removedCount": 40,
-  "newReviewsThisRun": 0,
+  "newReviewsThisRun": 1,
   "removedThisRun": 0,
   "reappearedThisRun": 0,
   "fullRescan": false,
   "reviews": [
+    {
+      "id": "7af8bcfa35a1e5d3",
+      "rating": 5,
+      "postDate": "2026-11-29",
+      "title": "強力吸引力で長期使用も期待出来そう。",
+      "body": "吸引力が素晴らしく、絨毯に付着した目に見えるゴミは全て吸引するし、粉状の塵埃も全て吸い取ってくれて、絨毯１枚で、ゴミが満杯になったのには驚いた。カップが0.25Lで小さいが、簡単に捨てられるし、犬も飼ってないので、清掃重視で我慢しよう。BLDCモーターが600時間吸引力が保持出来るので、週１回４５分清掃でも、１５年間持つことになり、長期使用が期待出来そう。充電池は３００回充放電なので、約６年使用出来そうで、今の所、予備購入はもう少し様子を見たい。自立式、コンパクト収納は大変気に入っているが、篏合部がチャチで、耐久性が気になる。重量１．８ｋｇは、老人でも手頃な重さで、余り軽くすると浮き上がるので、2ｋｇ位が適正という評価もあり、篏合部にもう少し重量を増加させてもと思いました。本体１ｋｇ未満はハンディで、床以外のソファー等に重宝してます。",
+      "nickname": "塔中仮想",
+      "age": null,
+      "gender": null,
+      "first_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-29"
+    },
     {
       "id": "d8e7c76856f716c6",
       "rating": 5,
@@ -984,7 +996,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-11-01",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "33861a662a46d274",
@@ -1371,7 +1383,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-25",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "e7f69e9ed5f961fd",
@@ -1444,7 +1456,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-20",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "0387eaed1a09283a",
@@ -1735,7 +1747,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "c658c675a84af9cc",
@@ -1987,7 +1999,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-10",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "2f9f75a7cd78b38e",
@@ -2131,7 +2143,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-08",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "bb57617d849b20da",
@@ -2264,7 +2276,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-05",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "48bf8224c80f9756",
@@ -2276,7 +2288,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-06",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "18c55ebfea299360",
@@ -2348,7 +2360,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-05",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "73c94b517ca765d2",
@@ -2540,7 +2552,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-02",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "73db476a6c6851f8",
@@ -2588,7 +2600,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-10-01",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "9622d08ff641f259",
@@ -2636,7 +2648,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-30",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "b5508643a00bc5c3",
@@ -2912,7 +2924,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-27",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "967681d640595b47",
@@ -2997,7 +3009,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "985ff2509aa916cd",
@@ -3009,7 +3021,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "28a451a75445198b",
@@ -3129,7 +3141,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-25",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "b26a7bcaf10ed9e8",
@@ -3165,7 +3177,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-24",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "789a104d69d0d017",
@@ -3333,7 +3345,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-22",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "58e504162eca189e",
@@ -3514,7 +3526,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-20",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "fb29f4fa3812da26",
@@ -3766,7 +3778,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-18",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "78361b9cf5f79b42",
@@ -3850,7 +3862,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-17",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "2cc83ae31bb57057",
@@ -4524,7 +4536,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "17fdf409a281fc0d",
@@ -4572,7 +4584,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "cbfc7f8403df0ac0",
@@ -4776,7 +4788,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-12",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "e52806db7e1cb001",
@@ -4788,7 +4800,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-12",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "585090f8f8952718",
@@ -4800,7 +4812,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-12",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "8aeec239586cb6b9",
@@ -5031,7 +5043,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "17af0b185ff87c8e",
@@ -5043,7 +5055,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a61fa6b2f8813ecf",
@@ -5236,7 +5248,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-10",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a7f49fd0d0b01703",
@@ -5248,7 +5260,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-10",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "3312624e17ebaa1d",
@@ -5464,7 +5476,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-09",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "5f80a0e30fc1b611",
@@ -5476,7 +5488,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-09-09",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "b2308e50656c7577",
@@ -6365,7 +6377,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-28",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "558ccb86102ea3ff",
@@ -6726,7 +6738,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-21",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "d14052f9de0ea1df",
@@ -7110,7 +7122,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-15",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "14991ecc9e8c84b5",
@@ -7314,7 +7326,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-12",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "88f5966f34532c49",
@@ -7326,7 +7338,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "795acee26fae37fe",
@@ -7434,7 +7446,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-11",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "91f19eb52e18f165",
@@ -7542,7 +7554,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-11",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "ce74c01fae360f88",
@@ -7614,7 +7626,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-10",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "0e4d0a96556ba32c",
@@ -7928,7 +7940,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-05",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "731b90b30ffffa72",
@@ -8194,7 +8206,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-08-02",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a1098952fbdf439a",
@@ -8278,7 +8290,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-28",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "4b5d39ff2ff8651d",
@@ -8290,7 +8302,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-28",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "43844877a7f90b4d",
@@ -8302,7 +8314,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-28",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "174fd1f8a2816f53",
@@ -8423,7 +8435,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-25",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "36813ddd6ca15e03",
@@ -8435,7 +8447,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "802574f95f260202",
@@ -8447,7 +8459,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "0f4c9f981b492da9",
@@ -8579,7 +8591,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-25",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "5bf2aa659d319967",
@@ -8688,7 +8700,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-24",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "3987bb948a32d291",
@@ -8772,7 +8784,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-23",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "e13afeacc055ee21",
@@ -8892,7 +8904,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "38cc72b4dcc3e773",
@@ -8989,7 +9001,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-21",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "3b8c2bc2ea0fb934",
@@ -9073,7 +9085,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-20",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "32c891242e2aa84f",
@@ -9121,7 +9133,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-19",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "ca8f8bc42e0cc99e",
@@ -9205,7 +9217,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-17",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "33844140a3ba34e3",
@@ -9458,7 +9470,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "242b1b6b35c73f0f",
@@ -9470,7 +9482,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "91fdf78cdbdbd305",
@@ -9482,7 +9494,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "5f09de429c105a71",
@@ -10095,7 +10107,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-05",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "dbb0086a0acb0a79",
@@ -10239,7 +10251,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-07-03",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "12a00e8dab81948e",
@@ -10505,7 +10517,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-29",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "6174efe53b6ddf09",
@@ -10553,7 +10565,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-28",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "6c7564ddf2cd96f0",
@@ -10709,7 +10721,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a7a58765821e421b",
@@ -10733,7 +10745,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-26",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a4130929a27e626f",
@@ -11057,7 +11069,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-22",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "e0d36ab9b2f2dd63",
@@ -11201,7 +11213,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-20",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "5d0ac81530367fe2",
@@ -11381,7 +11393,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-18",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "a0cd07cffc85bbe7",
@@ -11393,7 +11405,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-18",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "8c6d3aa01c112435",
@@ -11489,7 +11501,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-16",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "04841abf74df1e49",
@@ -11621,7 +11633,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-15",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "f557b03ff29e81a5",
@@ -11718,7 +11730,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-14",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "07453d5d83fc2157",
@@ -11886,7 +11898,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "66b253367b3266bc",
@@ -11922,7 +11934,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-13",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "8b1ef3cf93b63eea",
@@ -12066,7 +12078,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-12",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "18404fcd9d37f912",
@@ -12417,7 +12429,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-10",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "d49d80338f096821",
@@ -12561,7 +12573,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-09",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "412ea83260e84528",
@@ -12585,7 +12597,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-09",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "2a84628fd7acd2ab",
@@ -13258,7 +13270,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-06-04",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "22fdbf9a2d0ebacf",
@@ -13378,7 +13390,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-05-31",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "ef3dd37a73de8b60",
@@ -13691,7 +13703,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-05-20",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "698053fdd6955394",
@@ -14124,7 +14136,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-05-14",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "0d399b239b60d12a",
@@ -14533,7 +14545,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-05-07",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "ccb1734a4aa1fa2c",
@@ -14882,7 +14894,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-14",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "96863ec5c0459954",
@@ -15482,7 +15494,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-06",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "dd63eb5eb4f7c5af",
@@ -15590,7 +15602,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-04",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "96eb06b9e56ed4dd",
@@ -15602,7 +15614,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-04",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "f157c17ede893eb0",
@@ -15734,7 +15746,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-02",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "6c1ff44096229aa4",
@@ -15746,7 +15758,7 @@
       "age": null,
       "gender": null,
       "first_seen_at": "2026-04-02",
-      "last_seen_at": "2026-11-26"
+      "last_seen_at": "2026-11-29"
     },
     {
       "id": "7436b23d722b9a84",
