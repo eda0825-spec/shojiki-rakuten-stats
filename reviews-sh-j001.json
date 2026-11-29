@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T17:32:01Z",
+  "updatedAt": "2026-11-29T23:51:24Z",
   "product": "sh-j001",
   "itemNumber": "10000000",
   "summary": {
     "rating": 4.56,
-    "count": 2116
+    "count": 2117
   },
   "reviewsCount": 2023,
   "activeCount": 1983,
   "removedCount": 40,
-  "newReviewsThisRun": 1,
+  "newReviewsThisRun": 0,
   "removedThisRun": 0,
   "reappearedThisRun": 0,
   "fullRescan": false,
