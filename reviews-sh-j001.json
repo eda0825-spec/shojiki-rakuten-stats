@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T07:22:41Z",
+  "updatedAt": "2026-11-30T21:00:17Z",
   "product": "sh-j001",
   "itemNumber": "10000000",
   "summary": {
-    "rating": 4.56,
-    "count": 2118
+    "rating": 4.55,
+    "count": 2123
   },
-  "reviewsCount": 2158,
-  "activeCount": 2116,
+  "reviewsCount": 2159,
+  "activeCount": 2117,
   "removedCount": 42,
-  "newReviewsThisRun": 0,
+  "newReviewsThisRun": 1,
   "removedThisRun": 0,
   "reappearedThisRun": 0,
   "fullRescan": false,
@@ -21,6 +21,18 @@
       "title": null,
       "body": "軽くて、吸引力も良いです。ヘッドが薄いので、テーブルなど低い所の床も掃除しやすくて満足しています。",
       "nickname": "購入者",
+      "age": null,
+      "gender": null,
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30"
+    },
+    {
+      "id": "6ae95835e89f17e5",
+      "rating": 4,
+      "postDate": "2026-11-30",
+      "title": "母ハマる",
+      "body": "高齢の母にプレゼント。今まで業務用の差し込み掃除機だったのですがホースが重く持てなくなり初めてスティックタイプです。充電するのが面倒だと言ってますが、掃除したあとにゴミがカップに溜まるのをみて達成感があるとの事でカップをみてはニヤニヤしてハマったようです。他のを試した事がないの比較できないのですが、デザインも良く使用方法もわかりやすくてお掃除するのが楽しいそうです。星あとひとつは家電量販店で試しにスティックタイプはどのようなものか見せた時に持ったものよりかなり重く感じるとの事でもう少し軽量化されたら嬉しいと言ってました。",
+      "nickname": "とーこ6028",
       "age": null,
       "gender": null,
       "first_seen_at": "2026-11-30",
