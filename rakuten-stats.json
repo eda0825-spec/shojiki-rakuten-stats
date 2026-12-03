@@ -1,18 +1,18 @@
 {
   "rating": 4.56,
-  "count": 2137,
+  "count": 2139,
   "itemCode": "shojiki-official:10000000",
   "products": {
     "sh-j001": {
       "rating": 4.56,
-      "count": 2137,
+      "count": 2139,
       "itemCode": "shojiki-official:10000000"
     },
     "sh-j002": {
       "rating": 4.59,
-      "count": 1001,
+      "count": 1002,
       "itemCode": "shojiki-official:10000004"
     }
   },
-  "updatedAt": "2026-12-02T18:48:23Z"
+  "updatedAt": "2026-12-03T22:31:18Z"
 }
